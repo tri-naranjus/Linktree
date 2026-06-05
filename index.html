@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tri-Naranjus · Enlaces</title>
+  <meta name="description" content="Newsletter, suscripción y webs de Tri-Naranjus / eltrina." />
+
+  <!-- Open Graph para que se vea bien al compartir el enlace -->
+  <meta property="og:title" content="Tri-Naranjus · Enlaces" />
+  <meta property="og:description" content="Suscríbete a la newsletter y descubre mis webs." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #fafafa;
+      --card: #ffffff;
+      --text: #1a1a1a;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #f97316;        /* naranja sutil de marca */
+      --accent-hover: #ea580c;
+      --radius: 14px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 48px 20px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .avatar {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #fb923c, #f97316);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 38px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 14px rgba(249, 115, 22, 0.25);
+      user-select: none;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 32px;
+      text-align: center;
+    }
+
+    .links {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      padding: 16px 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+    }
+
+    .link:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+      border-color: #d1d5db;
+    }
+
+    .link .icon {
+      font-size: 20px;
+      width: 24px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    .link .label { flex: 1; }
+
+    /* Botón destacado: la suscripción */
+    .link.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .link.primary:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 380px) {
+      body { padding: 32px 16px; }
+      .link { padding: 14px 16px; font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="avatar" aria-hidden="true">🍊</div>
+    <h1>Tri-Naranjus</h1>
+    <p class="tagline">Newsletter, ideas y mis proyectos</p>
+
+    <nav class="links">
+      <a class="link primary" href="https://tinyurl.com/eltrina-news" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">✉️</span>
+        <span class="label">Suscríbete a la newsletter</span>
+      </a>
+
+      <a class="link" href="https://eltrina.substack.com" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">📰</span>
+        <span class="label">Lee Tri-Naranjus en Substack</span>
+      </a>
+
+      <a class="link" href="https://eltrina.es" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🌐</span>
+        <span class="label">eltrina.es</span>
+      </a>
+
+      <a class="link" href="https://tri-naranjus.com" target="_blank" rel="noopener">
+        <span class="icon" aria-hidden="true">🍊</span>
+        <span class="label">tri-naranjus.com</span>
+      </a>
+    </nav>
+
+    <footer>© Tri-Naranjus</footer>
+  </main>
+</body>
+</html>
